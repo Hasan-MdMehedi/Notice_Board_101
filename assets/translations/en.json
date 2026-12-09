@@ -1,0 +1,95 @@
+{
+  "app_title": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "loading": "Loading notices"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread",
+    "unread_count": "{} unread notices"
+  },
+  "category": {
+    "classes": "Classes",
+    "exams": "Exams",
+    "general": "General"
+  },
+  "notice": {
+    "new": "New",
+    "unread_label": "Unread",
+    "read_label": "Read",
+    "tap_to_open": "Tap to open",
+    "tap_to_close": "Tap to close",
+    "attachment": "Open attachment",
+    "swipe_mark_read": "Mark read",
+    "swipe_mark_unread": "Mark unread"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{} min ago",
+    "hours_ago": "{} h ago",
+    "yesterday": "Yesterday",
+    "weekday": {
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat",
+      "7": "Sun"
+    },
+    "month": {
+      "1": "Jan",
+      "2": "Feb",
+      "3": "Mar",
+      "4": "Apr",
+      "5": "May",
+      "6": "Jun",
+      "7": "Jul",
+      "8": "Aug",
+      "9": "Sep",
+      "10": "Oct",
+      "11": "Nov",
+      "12": "Dec"
+    }
+  },
+  "empty": {
+    "title": "No notices yet",
+    "message": "New notices from your school show up here",
+    "caught_up_title": "You're all caught up",
+    "caught_up_message": "There are no unread notices right now.",
+    "category_title": "Nothing here yet",
+    "category_message": "There are no notices in this category."
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "offline": "Check your connection and try again.",
+    "server": "Something went wrong on our side. Please try again.",
+    "retry": "Retry",
+    "refresh_failed": "Couldn't refresh. Showing the last notices."
+  },
+  "snackbar": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_all_failed": "Couldn't mark all as read",
+    "update_failed": "Couldn't update the notice",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "all_marked_read": "All notices marked as read",
+    "link_failed": "Couldn't open the link",
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "menu": {
+    "more": "More options",
+    "switch_language": "বাংলায় দেখুন",
+    "theme_system": "Theme: System",
+    "theme_light": "Theme: Light",
+    "theme_dark": "Theme: Dark",
+    "debug_title": "Debug (mock API)",
+    "fail_next_load": "Fail next load",
+    "fail_next_save": "Fail next save",
+    "reload": "Reload from scratch",
+    "empty_response": "Empty response"
+  }
+}
