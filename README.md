@@ -56,7 +56,6 @@ fail once. Nothing fails at random.
 
 ## Features
 
-**Must have**
 - Notices fetched through a repository from a mock API (Dio + custom mock adapter, local JSON, 5 s delay).
 - All / Unread filter chips, unread count badge, pull to refresh, skeletons.
 - Tap a notice → it expands in place (no detail screen) and is marked read instantly; the badge counts down at once.
@@ -66,10 +65,6 @@ fail once. Nothing fails at random.
 - English and Bangla with easy_localization (no hard-coded user text). Bangla digits in counts and times.
 - Light and dark mode; colours and spacing come from the theme.
 
-**Bonus (all three done, kept small)**
-- Category filter chips (Classes / Exams / General).
-- Swipe a notice to mark read/unread, with Undo.
-- Attachment chip when a notice has a link.
 
 ---
 
@@ -155,16 +150,13 @@ memory, so the next GET returns the new state.
 
 - Pagination / infinite scroll (12 notices don't need it).
 - Real push notifications and a real backend.
-- Golden tests and full widget tests for the screen (unit tests cover the
-  optimistic/rollback logic and the mock API instead).
-- A shimmer package — the skeleton is a simple pulsing animation.
 
 ## With more time
 
 - Offline cache of the whole list (show last notices instantly, then refresh).
 - Queue failed saves and retry them automatically when back online.
 - Widget tests for each state + golden tests in light/dark and en/bn.
-- Search, and "notice opened" analytics.
+- Search and "notice opened" analytics.
 - Bundle a Bangla font (Noto Sans Bengali) for identical rendering on every device.
 
 ---
