@@ -65,7 +65,7 @@
       "published_at": "08:30:00",
       "days_ago": 0,
       "is_read": false,
-      "attachment_url": "https://example.com/notice-101/exam-routine.pdf"
+      "attachment_url": "demo://attachment/exam_routine"
     },
     {
       "id": "n_007",
@@ -99,7 +99,7 @@
       "published_at": "14:20:00",
       "days_ago": 4,
       "is_read": false,
-      "attachment_url": "https://example.com/notice-101/results/model-test-1"
+      "attachment_url": "demo://attachment/model_test_1"
     },
     {
       "id": "n_010",
@@ -122,7 +122,7 @@
       "published_at": "15:45:00",
       "days_ago": 2,
       "is_read": false,
-      "attachment_url": "https://example.com/notice-101/meet/chemistry-lab"
+      "attachment_url": "demo://attachment/chemistry_lab"
     },
     {
       "id": "n_012",

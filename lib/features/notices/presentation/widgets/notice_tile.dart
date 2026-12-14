@@ -6,6 +6,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../domain/notice.dart';
 import '../controllers/notice_list_ui_state.dart';
 import '../notice_actions.dart';
+import 'demo_attachment_sheet.dart';
 import 'notice_card.dart';
 
 /// A [NoticeCard] connected to state: tap to open, swipe to toggle read.
@@ -34,10 +35,19 @@ class NoticeTile extends ConsumerWidget {
         notice: notice,
         isExpanded: isExpanded,
         onTap: () => NoticeActions(context, ref).toggleOpen(notice),
-        onAttachmentTap: () =>
-            NoticeActions(context, ref).openAttachment(notice.attachmentUrl!),
+        onAttachmentTap: () => _openAttachment(context, ref),
       ),
     );
+  }
+
+  void _openAttachment(BuildContext context, WidgetRef ref) {
+    final url = notice.attachmentUrl!;
+    final demoId = DemoAttachmentSheet.idFrom(url);
+    if (demoId != null) {
+      DemoAttachmentSheet.show(context, demoId);
+    } else {
+      NoticeActions(context, ref).openAttachment(url);
+    }
   }
 }
 

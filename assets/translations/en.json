@@ -25,6 +25,21 @@
     "swipe_mark_read": "Mark read",
     "swipe_mark_unread": "Mark unread"
   },
+  "attachment": {
+    "demo_note": "Demo data. This notice will be updated.",
+    "exam_routine": {
+      "title": "Half-yearly exam routine",
+      "body": "Dates: 1st to 12th of next month, 10:00 AM to 1:00 PM.\nSubjects: Bangla, English, Math, Physics, Chemistry, Biology.\nRooms: The seat plan will be posted on the notice board.\nRules: Bring your admit card and arrive 15 minutes early."
+    },
+    "model_test_1": {
+      "title": "Model Test 1 results",
+      "body": "Marks: Subject-wise marks are in your profile.\nMerit list: The top 10 will be announced in class.\nReview: Apply for a script review within 3 days."
+    },
+    "chemistry_lab": {
+      "title": "Chemistry lab (online)",
+      "body": "Time: Wednesday, 3:00 PM to 4:30 PM.\nTopic: Acid-base titration.\nJoining: The meeting link will be shared 10 minutes before class.\nPrepare: Keep your lab notebook and calculator ready."
+    }
+  },
   "time": {
     "just_now": "Just now",
     "minutes_ago": "{} min ago",
