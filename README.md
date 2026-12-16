@@ -181,7 +181,7 @@ All taken on one phone, saved in `docs/screenshots/`:
 | Loading | Empty | Error | All caught up | Dark + Bangla |
 |---|---|---|---|---|
 
-30-second screen recording: [`docs/Video 2026-12-16 at 6.34.05 PM.mp4`](docs/demo.mp4)
+30-second screen recording video and Screenshot are saved in `docs/screenshots/` 
 
 ## AI usage log
 
