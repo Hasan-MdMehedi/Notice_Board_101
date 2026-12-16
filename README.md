@@ -177,13 +177,11 @@ All taken on one phone, saved in `docs/screenshots/`:
 
 | Notices | Opened in place | Save failed (rollback) |
 |---|---|---|
-| ![](docs/screenshots/1_notices.png) | ![](docs/screenshots/2_opened.png) | ![](docs/screenshots/3_rollback.png) |
 
 | Loading | Empty | Error | All caught up | Dark + Bangla |
 |---|---|---|---|---|
-| ![](docs/screenshots/4_loading.png) | ![](docs/screenshots/5_empty.png) | ![](docs/screenshots/6_error.png) | ![](docs/screenshots/7_caught_up.png) | ![](docs/screenshots/8_dark_bn.png) |
 
-30-second screen recording: [`docs/demo.mp4`](docs/demo.mp4)
+30-second screen recording: [`docs/Video 2026-12-16 at 6.34.05 PM.mp4`](docs/demo.mp4)
 
 ## AI usage log
 
